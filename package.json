@@ -1,0 +1,27 @@
+{
+  "name": "web-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jquery": "^3.7.1",
+    "jquery.easing": "^1.4.1",
+    "leaflet": "^1.9.4",
+    "slick": "^1.12.2",
+    "slick-carousel": "^1.8.1",
+    "typed.js": "^2.1.0",
+    "webpack": "^5.101.3"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "style-loader": "^4.0.0"
+  }
+}
