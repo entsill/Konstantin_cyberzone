@@ -15,10 +15,10 @@
             <img src="images/Copilot_20251001_093753-removebg-preview.png" alt="" class="logo">
             <nav>
                 <ul>
-                    <li><a href="">О нас</a></li>
-                    <li><a href="">Зоны</a></li>
-                    <li><a href="">Новости</a></li>
-                    <li><a href="">Контакты</a></li>
+                    <li><a href="#game">О нас</a></li>
+                    <li><a href="#bar">Бар</a></li>
+                    <li><a href="#news">Новости</a></li>
+                    <li><a href="#form">Контакты</a></li>
                 </ul>
             </nav>
             <menu id="menuBtn">
@@ -33,10 +33,10 @@
             <img src="images/Copilot_20251001_093753-removebg-preview.png" alt="" class="logo">
             <nav>
                 <ul>
-                    <li><a href="">О нас</a></li>
-                    <li><a href="">Зоны</a></li>
-                    <li><a href="">Новости</a></li>
-                    <li><a href="">Контакты</a></li>
+                    <li><a href="#game">О нас</a></li>
+                    <li><a href="#bar">Бар</a></li>
+                    <li><a href="#news">Новости</a></li>
+                    <li><a href="#form">Контакты</a></li>
                 </ul>
             </nav>
             <menu id="menuBtn">
@@ -62,15 +62,15 @@
                     <img src="images/Group 49.png" alt="modalImg" class="modalImg">
                     <div class="modalList">
                         <ul>
-                            <li><a href="">О нас</a></li>
-                            <li><a href="">Зоны</a></li>
-                            <li><a href="">Новости</a></li>
-                            <li><a href="">Контакты</a></li>
+                            <li><a href="#game">О нас</a></li>
+                            <li><a href="#bar">Бар</a></li>
+                            <li><a href="#news">Новости</a></li>
+                            <li><a href="#form">Контакты</a></li>
                         </ul>
                     </div>
                 </div>
             </div>
-            <a href="" class="order">
+            <a href="#form" class="order">
                 <div class="orderPc dropShadowGreen2">
                     <img src="images/Vector.svg">
                     <span>ЗАБРОНИРОВАТЬ ПК</span>
@@ -109,14 +109,14 @@
             <div class="slide slide6"><span class="slideName">LEAGUE OF LEGENDS</span></div>
             <div class="slide slide7"><span class="slideName">VALORANT</span></div>
         </div>
-        <a href="" class="order">
+        <a href="#form" class="order" id="game">
             <div class="orderPc dropShadowGreen2">
                 <img src="images/Vector.svg">
                 <span>ЗАБРОНИРОВАТЬ ПК</span>
             </div>
         </a>
     </section>
-    <section class="organizationSection">
+    <section class="organizationSection" id="organizatiion">
         <div class="organization">
             <div class="column1">
                 <h1 class="aboutCompany">О ЗАВЕДЕНИИ</h1>
@@ -140,7 +140,7 @@
                 <div class="address">
                     <img src="images/Glyph (1).svg" alt="">
                     <ul>
-                        <li><span>Адрес</span>: Ул Кирова проспект, 72, Брест;</li>
+                        <li><span>Адрес</span>: Ул Кирова проспект, 82, Брест;</li>
                         <li><span>Телефон</span>: +375 (33) 674-10-25</li>
                         <li><span>Время работы</span>: круглосуточно</li>
                     </ul>
@@ -161,11 +161,11 @@
             </div>
         </div>
     </section>
-    <section class="advantagesSection">
+    <section class= "advantagesSection" id="advantages">
         <div class="ourAdvantages">
             <img src="images/Copilot_20251001_093753-removebg-preview.png" alt="" class="logo">
             <h1>НАШИ ПРЕИМУЩЕСТВА</h1>  
-            <div class="advantages  Block">
+            <div class="advantagesBlock">
                 <div class="vCardsNMonitors">
                     <div class="card">
                         <img src="images/Group 25.png" alt="">
@@ -215,11 +215,11 @@
             </div>
         </div>
     </section>
-    <section class="barSection">
+    <section class="barSection" id="bar">
         <div class="barContainer">
             <h1><img src="images/cocktail (1) 1.png" alt="">PREMIUM БАР</h1>
             <p>Наше заведение подарит каждому гостю приятную атмосферу и гастрономическое удовольствие. Здесь вы найдёте все для отдыха: аппетитный выбор пиццы, салатов, пасты, десертов и других блюд никого не оставит равнодушным. Широкий ассортимент напитков не только утолит жажду, но и оставит свежее послевкусие, за которым захочется вернуться ещё раз</p>
-            <a href="" class="order">
+            <a href="#form" class="order">
                 <div class="orderPc dropShadowGreen2">
                     <img src="images/Vector.svg">
                     <span>ЗАБРОНИРОВАТЬ ПК</span>
@@ -227,7 +227,7 @@
             </a>        
         </div>
     </section>
-    <section class="newsSection">
+    <section class="newsSection" id="news">
         <div class="newsBlock">
             <div class="newsDescription">
                 <h1>НАШИ СОБЫТИЯ</h1>
@@ -263,36 +263,36 @@
             </div>
         </div>
     </section>
-    <section class="formSection">
-        <div class="formBlock">
+    <section class="formSection" id="form">
+        <form class="formBlock" id="contact-form">
             <div class="callback">
                 <h1 class="dropShadow">ОБРАТНАЯ СВЯЗЬ</h1>
             </div>
             <div class="email">
                 <label for="email">EMAIL</label>
-                <input type="email" name="email" id="email">
+                <input type="email" name="email" id="email" required>
             </div>
             <div class="name">
                 <label for="name">ИМЯ</label>
-                <input type="text" name="name" id="name">
+                <input type="text" name="name" id="name" required>
             </div>
             <div class="message">
                 <label for="message">ТЕКСТ СООБЩЕНИЯ</label>
-                <textarea name="message" id="message" style="resize: none" rows="5"></textarea>
+                <textarea name="message" id="message" style="resize: none" rows="5" required></textarea>
             </div>
             <div class="formBtn">
-                <input type="submit" class="dropShadow">
+                <input type="submit" class="dropShadow" value="Отправить">
             </div>
-        </div>
+        </form>
         <img src="images/PngItem_2113489 1.png" alt="">
     </section>
-    <footer>
+    <footer id="footer">
         <div class="contactInfo">
             <div class="label">
                 <h1>КОНТАКТНАЯ ИНФОРМАЦИЯ</h1>
             </div>
             <div class="addressNContacts">
-                <p style="margin-bottom: -5px;">Ул Кирова, проспект 72, Брест;</p> 
+                <p style="margin-bottom: -5px;">Ул Кирова, дом 82, Брест;</p> 
                 <p><span>+375 (33) 674-10-25</span></p>
                 <p>Мы с тобой круглые сутки!</p>
                 <div class="icons">

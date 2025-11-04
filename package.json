@@ -12,6 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
     "jquery": "^3.7.1",
     "jquery.easing": "^1.4.1",
     "leaflet": "^1.9.4",

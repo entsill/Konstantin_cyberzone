@@ -85,7 +85,7 @@
   }
 
   .column1 {
-    max-width: 40%;
+    max-width: 30%;
   }
 
   .organization ul,
@@ -94,7 +94,9 @@
   .ps5Description {
     font-size: 1.4rem;
   }
-
+  .ps5Description {
+    text-align: end;
+  }
   .textDevices {
     font-size: 3.5rem;
   }
@@ -106,6 +108,7 @@
 
   .ps5Block {
     max-width: 25%;
+    text-align: end;
   }
    .ourAdvantages {
     width: 70%;
@@ -155,6 +158,32 @@
     .news {
     width: 60%;
     margin-left: 50px;
+  }
+   .formSection {
+    flex-direction: row;
+    justify-content: flex-start;
+    height: 70vh;
+    padding-left: 15%;
+  }
+
+  .formBlock {
+    width: 15%;
+    height: 60%;
+    padding: 50px;
+  }
+
+  .callback h1 {
+    font-size: 2rem;
+  }
+
+  .formSection img {
+      transform: rotate(180deg);
+      width: 800px;
+      height: 400px;
+      margin-top: 120px;
+  }
+  .formBlock input[type=submit] {
+    padding: 12px 24px;
   }
 }
 
@@ -317,6 +346,35 @@ nav ul, menu {
   .news {
     width: 60%;
   }
+    .scorpionImg img {
+    height: 350px;
+  }
+    .formSection {
+    flex-direction: row;
+    justify-content: center;
+    height: auto;
+    padding: 40px;
+  }
+
+  .formBlock {
+    width: 30%;
+    height: auto;
+    padding: 30px;
+  }
+
+  .callback h1 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .formSection img {
+    transform: rotate(180deg);
+    width: 500px;
+    height: 500px; 
+  }
+    footer h1 {
+    font-size: 2.2rem;
+  }
 }
 
 /* ------- смартфоны ------- */
@@ -468,12 +526,15 @@ menu {
   .ps5Section {
     flex-direction: column;
     align-items: center;
+    text-align: center;
     gap: 30px;
     margin-top: 8vh;
   }
 
   .ps5Block {
+    flex-direction: column;
     align-items: center;
+    text-align: center;
     max-width: 90%;
     margin-top: 0;
   }
@@ -485,6 +546,8 @@ menu {
   }
 
   .ps5Description {
+    flex-direction: column;
+    align-items: center;
     font-size: 1rem;
     text-align: center;
   }
@@ -544,6 +607,54 @@ menu {
   .newsDescription {
     width: 70%;
     text-align: center;
+  }
+  .scorpionImg img {
+    height: 350px;
+  }
+    .formSection {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    padding: 20px;
+    background-position: center;
+    margin-top: 30vh;
+    margin-bottom: 10vh;
+  }
+
+  .formBlock {
+    width: 60%;
+    height: 90%;
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .callback h1 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .formBlock input:not([type=submit]),
+  .formBlock textarea {
+    font-size: 0.9rem;
+  }
+  .formBlock input:not([type=submit]) {
+    height: 20%;
+  }
+  .formBlock textarea {
+    height: 80%;
+  }
+  .formBlock input[type=submit] {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin-top: 10%;
+  }
+
+  .formSection img {
+    display: none;
+  }
+  footer h1 {
+    font-size: 1.7rem;
   }
 }
 
@@ -864,7 +975,7 @@ padding-left: 0%;
     flex-direction: column;
 }
 .column2 {
-    margin-top: 15.5vh;
+    margin-top: 13.65vh;
     gap: 100px;
 }
 .organization ul {
@@ -923,11 +1034,11 @@ padding-left: 0%;
 
 .ps5Section {
     display: flex;
-    flex-direction: row;
     gap: 10%;
     width: 100%;
     font-family: 'Manrope';
     margin-top: 15vh;
+    margin-bottom: 10vh;
 }
 .playOn {
     color: white;
@@ -940,11 +1051,9 @@ padding-left: 0%;
 .ps5Block {
     display: flex;
     flex-direction: column;
-    align-items: end;
     margin-top: 16vh;
 }
 .ps5Description {
-    text-align: end;
     height: auto;
     color: white;
     margin-top: 30px;
@@ -993,10 +1102,16 @@ padding-left: 0%;
 .card {
     display: flex;
     flex-direction: column;
+    transition: all 1s ease-in-out;
 }
 .miniCard {
     display: flex;
     flex-direction: column;
+    transition: all 0.8s ease-in-out;
+}
+.card:hover, .miniCard:hover {
+    transform: scale(1.05);
+    box-shadow: 2px 2px 5px rgba(117, 6, 151, 0.315);
 }
 .desc {
     display: flex;
@@ -1091,20 +1206,14 @@ footer {
 
 .formSection {
     display: flex;
-    flex-direction: row;
     align-items: center;
     width: 100%;
-    height: 70vh;
-    padding-left: 15%;
     background-image: url('images/Group 7127 (3).png');
     font-family: 'Manrope';
 }
 .formBlock {
     display: flex;
     flex-direction: column;
-    width: 15%;
-    height: 60%;
-    padding: 50px;
     gap: 15px;
     border-radius: 25px;
     border: solid 2px rgba(204, 0, 255, 0.322);
@@ -1141,12 +1250,12 @@ background: linear-gradient(90deg, #ff00ff, #ffcc00);
   color: #fff;
   font-weight: bold;
   text-transform: uppercase;
-  padding: 12px 24px;
   cursor: pointer;
   box-shadow: 0 0 10px #ff00ff, 0 0 20px #ffcc00;
   border-radius: 10px;
   transition: all 0.3s ease-in-out, box-shadow 0.1s ease-in-out;
 }
+
 .formBlock input[type=submit]:active {
   transform: scale(0.99) !important;
   box-shadow: 0 0 15px #ff00ff, 0 0 30px #ffcc00, inset 0 0 10px #ff00ff;
@@ -1165,11 +1274,7 @@ background: linear-gradient(90deg, #ff00ff, #ffcc00);
     box-shadow: 0px 0px 8px #6EFF24;
 }
 .formSection img {
-    transform: rotate(180deg);
     z-index: 0;
-    width: 800px;
-    height: 400px;
-    margin-top: 120px;
 }
 
 .newsSection {
@@ -1178,6 +1283,7 @@ background: linear-gradient(90deg, #ff00ff, #ffcc00);
     justify-content: center;
     align-items: center;
     width: 100%;
+    min-height: 60vh;
     height: 60vh;
     font-family: 'Manrope';
     color: white;
@@ -1231,25 +1337,35 @@ background: linear-gradient(90deg, #ff00ff, #ffcc00);
     color: #d1d1d1;
 }
 .nextNew {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: #6EFF24;
-    border: none;
-    border-radius: 15px;
-    width: 60px;
-    height: 30px;
-    cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #6EFF24;
+  border: none;
+  border-radius: 15px;
+  width: 60px;
+  height: 30px;
+  cursor: pointer;
 }
 
 .date {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: #9124FF;
-    width: auto;
-    max-width: 30%;
-    padding: 5px;
-    border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #9124FF;
+  width: auto;
+  max-width: 30%;
+  padding: 5px;
+  border-radius: 5px;
+}
+.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.visible {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 2s ease-in;
 }
